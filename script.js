@@ -5,7 +5,7 @@ Typing Animation
 =====================================*/
 
 const words = [
-    "Senior DevOps Engineer",
+    "DevOps Engineer",
     "Azure Cloud Engineer",
     "Terraform Expert",
     "CI/CD Automation Specialist",
