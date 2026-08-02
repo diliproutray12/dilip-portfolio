@@ -205,6 +205,6 @@ This project is licensed under the MIT License.
 
 **Dilip Routray**
 
-Senior DevOps & Cloud Engineer
+ DevOps & Cloud Engineer
 
 Made with ❤️ using HTML, CSS & JavaScript.
